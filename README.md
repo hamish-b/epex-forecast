@@ -1,6 +1,6 @@
 # epex-forecast
 
-Simple forecast for the EPEX day-ahead morning auction (GB, GBP/MWh).
+Simple forecast for the EPEX day-ahead morning auction (GB, GBP/MWh). Originally created in 2 days for a job application task.
 
 ## Overview
 
